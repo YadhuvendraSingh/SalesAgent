@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+drafts/
+pdf_pages/
+streamlit/
+crm_spreadsheets/
