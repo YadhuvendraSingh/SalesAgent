@@ -2,7 +2,7 @@
 
 An open-source, **8-agent AI sales automation** system built for founders and agencies. It uses free-tier components and local SQLite, so you can run an entire autonomous sales department at near-zero software cost.
 
-## What’s included
+## What's included
 - **8 specialized agents:** BDR, SDR, Account Executive, Account Manager, CSM, Sales Director, Sales Manager, Sales Ops
 - **Streamlit dashboard:** lead sourcing, CRM, outreach queue, and agent logs
 - **Free-tier integrations:** Gemini 2.0 Flash, Gmail SMTP, Google Sheets, and Apollo-style person search
@@ -11,8 +11,8 @@ An open-source, **8-agent AI sales automation** system built for founders and ag
 ## Quick start
 1. Clone and enter:
    ```bash
-   git clone <your-repo-url>
-   cd sales-agent
+   git clone https://github.com/YadhuvendraSingh/SalesAgent.git
+   cd SalesAgent
    ```
 2. Install dependencies:
    ```bash
@@ -41,6 +41,9 @@ An open-source, **8-agent AI sales automation** system built for founders and ag
 - `project/gmail_sender.py` — SMTP + local draft fallback
 - `project/google_sheets.py` — SQLite ↔ Sheets sync
 - `project/orchestrator.py` — demo simulation runner
+
+## Architecture
+See `ROADMAP.md` for the full technical blueprint, phase-by-phase build plan, and agency pitching guide.
 
 ## License
 MIT. Use privately, pitch it as a service, or extend it.
